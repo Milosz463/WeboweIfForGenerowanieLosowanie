@@ -1,0 +1,16 @@
+<h3>Dzialanie if</h3>
+@if(auta.length >0){
+    <p>Masz {{auta.length}} aut w tablicy</p>
+}
+@else{
+    <p>Twoja tablica jest pusta</p>
+}
+<h3>Dzialanie for</h3>
+<ul>
+    @for(szpont of auta; track 0){
+        <li>{{szpont}} ( {{$index+1}} z {{auta.length}})</li>
+    }
+    @empty{
+        <li>Tablica pusta</li>
+    }
+</ul>

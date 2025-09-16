@@ -1,0 +1,27 @@
+<h2>Wiązanie dwukierunkowe</h2>
+<label>Imie
+    <input type="text" [(ngModel)]="imie"> <!--Zeby to zadzialalo trzeba dodac do inputow w ts FormsModule-->
+</label><br>
+<label>Nazwisko
+    <input type="text" [(ngModel)]="nazwisko">
+</label><br>
+<label>Wiek
+    <input type="number"[(ngModel)]=wiek>
+</label><br>
+<button (click)="wygeneruj()">Generuj login</button>
+<p>Cześć {{imie}}</p>
+
+<h2>Loswoanie liczby</h2>
+<button (click)="losuj()">Losuj liczby</button>
+
+<h2>Generwoanie hasła</h2>
+
+<label>Długość hasła
+<input type="number" [(ngModel)]="dlugosc" min="9" max="20">
+</label>
+
+<label>Uzyj znaków specjalnych
+<input type="checkbox" [(ngModel)]="znaki">
+</label>
+
+<button (click)="generujHaslo()">Generuj</button>
